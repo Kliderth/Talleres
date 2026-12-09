@@ -1,0 +1,4095 @@
+[
+    {
+        "id": "/works/OL4617640W",
+        "titulo": "The C Programming Language",
+        "subtitulo": null,
+        "autores": [
+            "Brian W. Kernighan",
+            "Dennis MacAlistair Ritchie"
+        ],
+        "editorial": "Prentice Hall PTR",
+        "fechaPublicacion": 1978,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9780133086232"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "2100715771"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780876924068"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9782225820700"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131099507"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "2225830355"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131175327"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9783446154971"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0130282774"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788993712674"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131103306"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "3446154973"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "2225820708"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9785279004737"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789197029643"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131193716"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131107687"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780133086218"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131148697"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9798473390988"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9798477772476"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0133086216"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "2225800685"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "3446159460"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0876924062"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131107502"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131175327"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131099500"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013110750X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9782225830358"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131158171"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131101633"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788320427196"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0876925964"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131101630"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "832042979X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9787111128069"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8320433568"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "7111128060"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132583039"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131158177"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9798473424911"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788320429794"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788320433562"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9197029645"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788131704943"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131148699"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132583038"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789332549449"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788570015860"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8570015860"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9782225800689"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9688802050"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013110859X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131103628"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0133086232"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9782100715770"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130282774"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131099841"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9798759820611"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781548817701"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131108592"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9332549443"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "5279004731"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013110330X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131099845"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9783446159464"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9782100051168"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8993712670"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9798468216194"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780876925966"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1548817708"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8131704947"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8320427193"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9798477795994"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131107682"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131103627"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131103702"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "2100051164"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131103709"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131193710"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789688802052"
+            }
+        ],
+        "categorias": [
+            "C (Computer program language)",
+            "C (programmeertaal)",
+            "C (Langage de programmation)",
+            "Computers",
+            "Software",
+            "open_syllabus_project",
+            "C (Lenguaje de programación de computadores)",
+            "C (Lenguaje de programación)",
+            "Lenguaje de programación (Computadoras electrónicas",
+            "Lenguajes de programación",
+            "C (LENGUAJE DE PROGRAMACION PARA COMPUTADORES)",
+            "C (Lenguaje de programación de computadora)",
+            "C++ (Computer program language)",
+            "Programming Languages",
+            "C.",
+            "Structure programme",
+            "Programmation langage C.",
+            "UNIX (computer operating system)",
+            "Langage C.",
+            "C",
+            "C (je ·zyk programowania)",
+            "Linguagem de programacao (outras)",
+            "Programming"
+        ],
+        "idioma": "pol",
+        "imagen": "https://covers.openlibrary.org/b/id/6684943-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL4617640W"
+    },
+    {
+        "id": "/works/OL28215322W",
+        "titulo": "Aplikasi Analisis Multivariate Dengan Program IBM SPSS 25 (9th ed)",
+        "subtitulo": null,
+        "autores": [
+            "Imam ghozali, 2018"
+        ],
+        "editorial": "Badan Penerbit Universitas Diponegoro",
+        "fechaPublicacion": 2018,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9789797040154"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9797040151"
+            }
+        ],
+        "categorias": [],
+        "idioma": "ind",
+        "imagen": "https://covers.openlibrary.org/b/id/14911282-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL28215322W"
+    },
+    {
+        "id": "/works/OL257263W",
+        "titulo": "The art of computer programming",
+        "subtitulo": null,
+        "autores": [
+            "Donald Knuth"
+        ],
+        "editorial": "Addison Wesley Professional",
+        "fechaPublicacion": 1922,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "0201038013"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780133488784"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201038019"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201038064"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134671826"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201896850"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0321637135"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780321637413"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781365490033"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201038057"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781365485169"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0134671988"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780321637130"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0134394550"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780133488838"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013399998X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201853922"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0321635787"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201896831"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201038021"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1201853930"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201038095"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0321637410"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201853940"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8177583352"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201038040"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0133488799"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201896842"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201853930"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0133764095"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780135328248"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201038048"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201896848"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201038072"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781365490057"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013467183X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780133488852"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780133764093"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781365490026"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780133999983"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201038064"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201896834"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780137926794"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780137926817"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0135328241"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780321635747"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201853949"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134671987"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0137935102"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780133488876"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201038218"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1365488535"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0321635744"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134671833"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780133488791"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0133488837"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201853933"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201853926"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201038224"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0134671821"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134671796"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780321635785"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781365488535"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0137926790"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0133488780"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788177587548"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201038099"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0134397606"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780135328347"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0321580508"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0321751043"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1365490025"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013348887X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780321534965"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201896855"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8177587544"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0321335708"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "136549005X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201485419"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0134394542"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134394541"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780321635761"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780321657312"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201038071"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134394558"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781365484421"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201038226"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1365485161"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201038217"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0321657314"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201485417"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0134671791"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134397603"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780321580504"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1365490033"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201038056"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0321635760"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201038026"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780321751041"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0321534964"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0135328349"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1365484424"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780321335708"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0133488853"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788177583359"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0137926812"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780137935109"
+            }
+        ],
+        "categorias": [
+            "Computer programming",
+            "Computer algorithms",
+            "Electronic digital computers",
+            "Programming",
+            "Qa76.6 .k64 1997",
+            "005.1",
+            "Long Now Manual for Civilization",
+            "Algorithms",
+            "Programming (Mathematics)",
+            "Algorithmes",
+            "Ordinateurs",
+            "Programmation",
+            "Computers",
+            "Компьютеры",
+            "Программирование",
+            "Computer programming. Algorithms",
+            "Combinatorial analysis",
+            "Programmeren (computers)",
+            "Software",
+            "Programmation (Informatique)",
+            "Programacao De Computadores",
+            "Computadores E Sistemas Analogicos E Digitais",
+            "Analise De Sistemas E Programacao",
+            "Calculo Numerico"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/136600-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL257263W"
+    },
+    {
+        "id": "/works/OL53184W",
+        "titulo": "The C++ programming language",
+        "subtitulo": null,
+        "autores": [
+            "Bjarne Stroustrup"
+        ],
+        "editorial": "Addison-Wesley",
+        "fechaPublicacion": 1986,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9788478290192"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8478290192"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "020112078X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788320423679"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201889544"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788320427271"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8320418712"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201675048"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201700735"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201675047"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201120783"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201539926"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "83-204-2375-0"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "382731660X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8320427274"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201539929"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8320423678"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0321563840"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201889543"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201700732"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9783827316608"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780321563842"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788320418712"
+            }
+        ],
+        "categorias": [
+            "C++ (Computer program language)",
+            "C++ (Computer programming language)",
+            "C (Programmiersprache)",
+            "C++ (Langage de programmation)",
+            "C++",
+            "Linguagens De Programacao (Geral)",
+            "open_syllabus_project",
+            "C (Computer program language)",
+            "Programming languages (electronic computers)",
+            "Computer programming",
+            "C plus plus (computer program language)",
+            "Computers &amp; the internet",
+            "C[plus plus] (Computer program language)",
+            "C++ Computer Programming Language",
+            "C plus plus (langage de programmation)",
+            "[manuel]",
+            "C++ (Lenguaje de programación)",
+            "Informatyka",
+            "C++ (język programowania)",
+            "Statystyka",
+            "Oprogramowanie",
+            "Podręczniki",
+            "Programming Languages"
+        ],
+        "idioma": "pol",
+        "imagen": "https://covers.openlibrary.org/b/id/136583-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL53184W"
+    },
+    {
+        "id": "/works/OL9305390W",
+        "titulo": "Object-oriented Programming with C++",
+        "subtitulo": null,
+        "autores": [
+            "E. Balagurusamy"
+        ],
+        "editorial": "Tata McGraw-Hill",
+        "fechaPublicacion": 1997,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9781259029936"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070669079"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070402119"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070402116"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "007462038X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780071072830"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0071072837"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780074620380"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070669074"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789389949186"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9389949181"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "125902993X"
+            }
+        ],
+        "categorias": [
+            "C++ (Computer program language)",
+            "Object-oriented programming (Computer science)",
+            "Programmation orientée objet (Informatique)",
+            "C++ (Langage de programmation)"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/10420384-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL9305390W"
+    },
+    {
+        "id": "/works/OL2784126W",
+        "titulo": "Programming Python",
+        "subtitulo": null,
+        "autores": [
+            "Mark Lutz"
+        ],
+        "editorial": "O'Reilly Media, Incorporated",
+        "fechaPublicacion": 1996,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9780596000851"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781449302856"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596150808"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789350232873"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596009259"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596529420"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1565921976"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596009250"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596158106"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596158101"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596000855"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596150806"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596529422"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9350232871"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1449302858"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781565921979"
+            }
+        ],
+        "categorias": [
+            "Qa76.73.p98 l88 2001",
+            "Qa 76.73 p98 l875 2001",
+            "Python",
+            "Object oriented",
+            "General",
+            "Games",
+            "Com051360",
+            "Cs.cmp_sc.app_sw",
+            "Cs.cmp_sc.prog_lang",
+            "Python (programmeertaal)",
+            "Python (computer program language)"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/805644-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL2784126W"
+    },
+    {
+        "id": "/works/OL30906747W",
+        "titulo": "Core Python Programming",
+        "subtitulo": null,
+        "autores": [
+            "R. Nageswara Rao"
+        ],
+        "editorial": "2017",
+        "fechaPublicacion": 2016,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9789390457151"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9390457157"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789351199427"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9351199428"
+            }
+        ],
+        "categorias": [],
+        "idioma": "hin",
+        "imagen": "https://covers.openlibrary.org/b/id/13192647-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL30906747W"
+    },
+    {
+        "id": "/works/OL16557740W",
+        "titulo": "The Program",
+        "subtitulo": null,
+        "autores": [
+            "Suzanne Young"
+        ],
+        "editorial": "Simon Pulse",
+        "fechaPublicacion": 2013,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "1442445807"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781442445802"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781442445819"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1442445815"
+            }
+        ],
+        "categorias": [
+            "Dystopian",
+            "Suicide",
+            "Dystopian Fiction",
+            "Author; Suzanne Young",
+            "Title; The Program",
+            "Science fiction",
+            "Love",
+            "Memory",
+            "Brainwashing",
+            "Love stories",
+            "Fiction",
+            "Reading Level-Grade 7",
+            "Reading Level-Grade 9",
+            "Reading Level-Grade 8",
+            "Reading Level-Grade 11",
+            "Reading Level-Grade 10",
+            "Reading Level-Grade 12",
+            "Children's fiction",
+            "Love, fiction",
+            "Suicide, fiction",
+            "Romance",
+            "Thrillers & Suspense",
+            "Juvenile fiction",
+            "Social Themes",
+            "Death",
+            "Young adult fiction"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/7441541-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL16557740W"
+    },
+    {
+        "id": "/works/OL22705232W",
+        "titulo": "Programming with Java",
+        "subtitulo": null,
+        "autores": [
+            "E. Balagurusamy"
+        ],
+        "editorial": "Mcgraw Hill Higher Education",
+        "fechaPublicacion": 2001,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9780074635421"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070617139"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070141698"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070617131"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070702241"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789351343202"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9351343200"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9353162343"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070702240"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "007014169X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0074635425"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789353162344"
+            }
+        ],
+        "categorias": [
+            "Computers internet programming java general"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/10487733-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL22705232W"
+    },
+    {
+        "id": "/works/OL27275831W",
+        "titulo": "Programming in ANSI C",
+        "subtitulo": null,
+        "autores": [
+            "E. Balagurusamy"
+        ],
+        "editorial": "5th",
+        "fechaPublicacion": 1994,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9789339219666"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070681821"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070681828"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070534772"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0074604015"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070534773"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070648227"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1259004619"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780074604014"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070648220"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "933921966X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781259004612"
+            }
+        ],
+        "categorias": [
+            "C (Computer program language)",
+            "Computer programming",
+            "Object-oriented programming (Computer science)"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/12597885-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL27275831W"
+    },
+    {
+        "id": "/works/OL3267304W",
+        "titulo": "Structure and Interpretation of Computer Programs (SICP)",
+        "subtitulo": null,
+        "autores": [
+            "Harold Abelson",
+            "Gerald Jay Sussman",
+            "Julie Sussman"
+        ],
+        "editorial": "MIT Press Ltd",
+        "fechaPublicacion": 1985,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9780070004221"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780262011532"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780262510455"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0262510367"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9783540569343"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788320427127"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780262510363"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "3540638989"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780262543231"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9783540638988"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "3540569340"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0262010771"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0262510456"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0262543230"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780262510875"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070004849"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0262510871"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "7111630548"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788173715273"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0262011530"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8173715270"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070004226"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9787111135104"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "3540423427"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9783540423423"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9787111630548"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070004846"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780262010771"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8320427126"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "7111135105"
+            }
+        ],
+        "categorias": [
+            "Computer programming",
+            "LISP (Computer program language)",
+            "mirror",
+            "pdf.yt",
+            "Computer science",
+            "Electronic digital computers, programming",
+            "LISP (Langage de programmation)",
+            "Programmeren (computers)",
+            "Computers",
+            "Programmation (Informatique)",
+            "Programmierung",
+            "LISP",
+            "Programming",
+            "TI 99/4A (Computer)",
+            "LOGO (Computer program language)",
+            "TI 99/4 (Computer)",
+            "scheme",
+            "Computer systemsprogramming",
+            "Qa76.6 .a255 1985",
+            "Qa 76.6 a141s 1985",
+            "001.64/2",
+            "Computer programs",
+            "Computer programs, design"
+        ],
+        "idioma": "ger",
+        "imagen": "https://covers.openlibrary.org/b/id/149338-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL3267304W"
+    },
+    {
+        "id": "/works/OL7943176W",
+        "titulo": "C++",
+        "subtitulo": null,
+        "autores": [
+            "Paul J. Deitel",
+            "Harvey M. Deitel"
+        ],
+        "editorial": "Palme Yaynclk",
+        "fechaPublicacion": 1996,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "0134448847"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292728216"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134448237"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1292460008"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0273779877"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0130384747"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132465403"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131368897"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0138092206"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292153346"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0273752766"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "6053556246"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788120343399"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1292460016"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0136121152"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8120343395"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780136085669"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "178236921X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780273752769"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0136152503"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292153414"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789332559592"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013246540X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132484589"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0134448235"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132662369"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1292153342"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292460017"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0613924177"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9332559597"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130384744"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131368893"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0136085660"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780136121152"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780273779872"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780613924177"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9786053556244"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132165419"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9786073227391"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134448848"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1292728213"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1292459980"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780138092207"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292459981"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780136152507"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "6073227396"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781782369219"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292460000"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132165414"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132662361"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1292153415"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132484587"
+            }
+        ],
+        "categorias": [
+            "Java (Computer program language)",
+            "C++ (Computer program language)",
+            "C (Computer program language)",
+            "C++",
+            "Computer program language",
+            "C (Langage de programmation)",
+            "C++ (Langage de programmation)",
+            "computers",
+            "computing",
+            "C plus plus (computer program language)",
+            "Object-oriented programming (Computer science)",
+            "Mathematics",
+            "Programming",
+            "Computer programming"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/15111450-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL7943176W"
+    },
+    {
+        "id": "/works/OL2784125W",
+        "titulo": "Learning Python",
+        "subtitulo": null,
+        "autores": [
+            "Mark Lutz",
+            "David Ascher"
+        ],
+        "editorial": "O'Reilly Media, Incorporated",
+        "fechaPublicacion": 1999,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "1548987832"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596513986"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596516800"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596002817"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596513984"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781548987831"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596554494"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "3897211297"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781449379322"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1600330215"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781449355739"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1449391753"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788173667381"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "144937932X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596516604"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596516606"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596158068"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1322126666"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596002815"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1565924649"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788184048261"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1565928938"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596158064"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781098171308"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781322126661"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8173667381"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1449355730"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596516802"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781449391751"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781600330216"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9783897211292"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8184048262"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1098171306"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1565928210"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596150280"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596554491"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781565928213"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781565928930"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596150288"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781565924642"
+            }
+        ],
+        "categorias": [
+            "Python (Langage de programmation)",
+            "Python (linguagem de programação)",
+            "Python (Lenguaje de programación de computadores)",
+            "Langage à objets",
+            "Python (programmeertaal)",
+            "Object-oriented programming (Computer science)",
+            "Python (Computer language)",
+            "Interpréteur",
+            "Python",
+            "COMPUTERS",
+            "Programming Languages",
+            "Engineering & Applied Sciences",
+            "General",
+            "Reference",
+            "Games",
+            "Com051360",
+            "Cs.cmp_sc.app_sw",
+            "Cs.cmp_sc.prog_lang",
+            "Professional, career & trade -> computer science -> programming languages (jr/sr)",
+            "Professional, career & trade -> computer science -> general",
+            "Professional, career & trade -> computer science -> python",
+            "Python (computer program language)",
+            "Computer science"
+        ],
+        "idioma": "ger",
+        "imagen": "https://covers.openlibrary.org/b/id/1312568-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL2784125W"
+    },
+    {
+        "id": "/works/OL8221396W",
+        "titulo": "C++ Programming",
+        "subtitulo": null,
+        "autores": [
+            "D. S. Malik"
+        ],
+        "editorial": "Thomson course technology",
+        "fechaPublicacion": 2004,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9781133526346"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1337669083"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781337669085"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781337696111"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1418836397"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0538747560"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0538798130"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "061916042X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781423902225"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "142390222X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1133526322"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781418836405"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780538798136"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "053874751X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780619160425"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781418836399"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1418836400"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781423902096"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1337696110"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1337684392"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780538747516"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1133526349"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781337684392"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780538747561"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0619160446"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780619160449"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1423902092"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781133526322"
+            }
+        ],
+        "categorias": [
+            "C++ (Computer program language)",
+            "C plus plus (computer program language)",
+            "Data structures (Computer science)",
+            "C++ (Langage de programmation)",
+            "Structures de données (Informatique)",
+            "Literary collections",
+            "Qa76.73.c153 m275 2009",
+            "Qa76.73.c153 m27 2009"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/762861-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL8221396W"
+    },
+    {
+        "id": "/works/OL3233592W",
+        "titulo": "C programming",
+        "subtitulo": null,
+        "autores": [
+            "K. N. King"
+        ],
+        "editorial": "W. W. Norton & Company",
+        "fechaPublicacion": 1996,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "0393969452"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8838785821"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0393979504"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788838785825"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780393979503"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780393969450"
+            }
+        ],
+        "categorias": [
+            "C (Computer program language)",
+            "Computer programming"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/252635-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL3233592W"
+    },
+    {
+        "id": "/works/OL4085889W",
+        "titulo": "Microprocessors and interfacing",
+        "subtitulo": null,
+        "autores": [
+            "Douglas V. Hall",
+            "Andrew L. Rood"
+        ],
+        "editorial": "Glencoe Division, Macmillan/Mcgraw-Hill",
+        "fechaPublicacion": 1900,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9780070257436"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070256927"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070255261"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070255265"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070257442"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070257429"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070256918"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070601674"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070257426"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070257443"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070257434"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070256934"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070601673"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780070256910"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070256926"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0070256934"
+            }
+        ],
+        "categorias": [
+            "Computer interfaces",
+            "Microprocessors",
+            "Programming",
+            "Programmation",
+            "Micro-ordinateurs",
+            "Microprocesseurs",
+            "Interfaces (Informatique)"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/9089229-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL4085889W"
+    },
+    {
+        "id": "/works/OL1961693W",
+        "titulo": "Extreme programming explained",
+        "subtitulo": null,
+        "autores": [
+            "Kent Beck",
+            "Cynthia Andres"
+        ],
+        "editorial": "Addison-Wesley Professional",
+        "fechaPublicacion": 1999,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "0201616416"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780321278654"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0134051998"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134051994"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "201616416"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134052021"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0321278658"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780201616415"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0134052021"
+            }
+        ],
+        "categorias": [
+            "Development",
+            "Programmation extrême",
+            "Logiciels",
+            "Développement",
+            "Software",
+            "Computer software",
+            "Computers",
+            "Computers - General Information",
+            "Computer Books: General",
+            "Programming - General",
+            "Computers / Programming / General",
+            "General",
+            "Computer software, development",
+            "Programmatuurtechniek",
+            "Métodos ágeis",
+            "Engenharia de programação",
+            "Computer software--development",
+            "Qa76.76.d47 b434 2000",
+            "005.1",
+            "Software development",
+            "EXtreme programming",
+            "Computer programming"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/5394766-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL1961693W"
+    },
+    {
+        "id": "/works/OL1753981W",
+        "titulo": "C how to program",
+        "subtitulo": null,
+        "autores": [
+            "Harvey M. Deitel",
+            "Paul J. Deitel",
+            "Abbey Deitel"
+        ],
+        "editorial": "Prentice-Hall International",
+        "fechaPublicacion": 1992,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "013058004X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131173347"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9785798901708"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132261197"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131180437"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780613918152"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131225435"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013122543X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131173340"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131911529"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131596829"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132883337"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130580047"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0536676690"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "579890170X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0536630550"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780536676696"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131857575"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132883333"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0613918150"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132261197"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131180436"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131596825"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131426443"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780536630551"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013191152X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131426443"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131857576"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130895721"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0130895725"
+            }
+        ],
+        "categorias": [
+            "C (Computer program language)",
+            "C[plus plus] (Computer program language)",
+            "Java (Computer program language)",
+            "C++ (Computer program language)",
+            "Object-oriented programming (Computer science)",
+            "C plus plus (computer program language)",
+            "Internet programming",
+            "LINGUAGEM DE PROGRAMAÇÃO",
+            "Java",
+            "Java (Langage de programmation)",
+            "Objektorientierte Programmierung",
+            "Programmation sur Internet",
+            "C (Langage de programmation)",
+            "C (linguagem de programação)",
+            "Linguagem de programacao (outras)",
+            "C (programmeertaal)",
+            "C (computer program language)"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/14520000-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL1753981W"
+    },
+    {
+        "id": "/works/OL15444205W",
+        "titulo": "Eloquent Javascript",
+        "subtitulo": null,
+        "autores": [
+            "Marijn Haverbeke"
+        ],
+        "editorial": "No Starch Press, Incorporated",
+        "fechaPublicacion": 2009,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9781593276614"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1593279507"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781593272821"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1593276613"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781718504110"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1718504101"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781548955519"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781718504103"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1593272820"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781593279509"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781593275846"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1548955515"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "171850411X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1593275846"
+            }
+        ],
+        "categorias": [
+            "Computer science",
+            "JavaScript",
+            "Programming Languages",
+            "Javascript (computer program language)"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/7082166-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL15444205W"
+    },
+    {
+        "id": "/works/OL1983429W",
+        "titulo": "Microprocessor Architecture, Programming, and Applications with the 8085",
+        "subtitulo": null,
+        "autores": [
+            "Ramesh S. Gaonkar"
+        ],
+        "editorial": "Prentice Hall",
+        "fechaPublicacion": 1996,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "8187972092"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0130195707"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0139012575"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130195708"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131988557"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131988552"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788187972099"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780139012570"
+            }
+        ],
+        "categorias": [
+            "Microprocessors",
+            "Computer architecture",
+            "Intel 8085 (Microprocessor)",
+            "Microprocessors, design and construction",
+            "Microprocessors, programming"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/3807360-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL1983429W"
+    },
+    {
+        "id": "/works/OL1701004W",
+        "titulo": "Programming Perl",
+        "subtitulo": null,
+        "autores": [
+            "Larry Wall",
+            "Tom Christiansen",
+            "Jon Orwant",
+            "Christiansen",
+            "WALL"
+        ],
+        "editorial": "O'Reilly Media",
+        "fechaPublicacion": 1990,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9789350236505"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596004923"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "2841771407"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781449321475"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "144932147X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1565928288"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596153670"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780937175644"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9350236508"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596004927"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596000270"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596150768"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781417625642"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1417625643"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9782841771400"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596000271"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596153678"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0596000278"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781565928282"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781565929746"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788173662652"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1565929748"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780596150761"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0937175641"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1565921496"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781565921498"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8173662657"
+            }
+        ],
+        "categorias": [
+            "Perl (Computer program language)",
+            "Computadores (software)",
+            "PERL",
+            "Programming languages (Electronic computers)",
+            "Perl (Langage de programmation)",
+            "Langages de programmation",
+            "COMPUTERS",
+            "General",
+            "Computer science",
+            "Games",
+            "Com051260",
+            "Cs.cmp_sc.prog_lang",
+            "Professional, career & trade -> computer science -> computer science",
+            "Professional, career & trade -> computer science -> general",
+            "Professional, career & trade -> engineering -> software engineering",
+            "Professional, career & trade -> computer science -> programming languages (jr/sr)",
+            "Professional, career & trade -> computer science -> perl",
+            "Com051350",
+            "Programming Languages"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/715250-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL1701004W"
+    },
+    {
+        "id": "/works/OL12409294W",
+        "titulo": "Core Python programming",
+        "subtitulo": null,
+        "autores": [
+            "Wesley Chun"
+        ],
+        "editorial": "Prentice Hall",
+        "fechaPublicacion": 2006,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "0137061595"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780137061594"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132269933"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132269937"
+            }
+        ],
+        "categorias": [
+            "Python (computer program language)"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/7972455-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL12409294W"
+    },
+    {
+        "id": "/works/OL7943173W",
+        "titulo": "C How to Program",
+        "subtitulo": null,
+        "autores": [
+            "Paul J. Deitel",
+            "Harvey M. Deitel"
+        ],
+        "editorial": "Pearson Prentice Hall",
+        "fechaPublicacion": 2007,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "129244326X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132404167"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0273776843"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780133976892"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9332555311"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013239300X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0136117260"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780137059669"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0133976890"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1292437073"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132404168"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013299044X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9353062829"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789332555310"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0137398395"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0133964612"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292437057"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132393003"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1292437006"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292437071"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132990448"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292443263"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0137059663"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0134147308"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8120348273"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780135404676"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "129211097X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1292436999"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292437002"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "812034006X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292437033"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780137398393"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292110974"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780136123569"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1292437030"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780136117261"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0136085881"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0136123562"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292436999"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1292437057"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780136085881"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780133964615"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788120348271"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788120340060"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789353062828"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0135404673"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780273776840"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1292110996"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781292110998"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134147307"
+            }
+        ],
+        "categorias": [
+            "Java (Computer program language)",
+            "C (Computer program language)",
+            "C++ (Computer program language)",
+            "C plus plus (computer program language)",
+            "Network programming",
+            "C/c++",
+            "Java",
+            "Mathematics"
+        ],
+        "idioma": "hin",
+        "imagen": "https://covers.openlibrary.org/b/id/11603839-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL7943173W"
+    },
+    {
+        "id": "/works/OL114676W",
+        "titulo": "Introduction to Java Programming",
+        "subtitulo": null,
+        "autores": [
+            "Y. Daniel Liang"
+        ],
+        "editorial": "Pearson Education",
+        "fechaPublicacion": 1999,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9780131489523"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131201170"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130319975"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132221580"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131489526"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131201174"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132237385"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131002252"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780136012672"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0136012671"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132237383"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131857215"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131857216"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132221586"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781580762557"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1580762557"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013031997X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131002258"
+            }
+        ],
+        "categorias": [
+            "Java (Computer program language)",
+            "Java (computer program language)",
+            "Computer programming",
+            "Object-oriented programming (Computer science)"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/85920-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL114676W"
+    },
+    {
+        "id": "/works/OL8021453W",
+        "titulo": "Programming Pearls",
+        "subtitulo": null,
+        "autores": [
+            "Jon Bentley"
+        ],
+        "editorial": "Addison-Wesley Professional",
+        "fechaPublicacion": 1999,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9780201657883"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134498027"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0134498038"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780134498034"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013449802X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0201657880"
+            }
+        ],
+        "categorias": [
+            "Computer programming"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/135673-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL8021453W"
+    },
+    {
+        "id": "/works/OL58316W",
+        "titulo": "Beginning programming for dummies",
+        "subtitulo": null,
+        "autores": [
+            "Wallace Wang",
+            "Olivier Engler"
+        ],
+        "editorial": "I D G Books Worldwide",
+        "fechaPublicacion": 1996,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "1417625368"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781118051078"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0470099682"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780764549977"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9782412056059"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0764508350"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "2412056056"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780470099681"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9785845912596"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "076450021X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0764505963"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780470088708"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0764549979"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0764559621"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780764500213"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "5845912598"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780764508356"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780764559624"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780764505966"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781118055045"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1118055047"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780764527906"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0764527908"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1118051076"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781417625369"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0470088702"
+            }
+        ],
+        "categorias": [
+            "Computer programming",
+            "QBasic (Computer program language)",
+            "Computer Technology",
+            "Nonfiction",
+            "Computer programs"
+        ],
+        "idioma": "rus",
+        "imagen": "https://covers.openlibrary.org/b/id/520470-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL58316W"
+    },
+    {
+        "id": "/works/OL15170814W",
+        "titulo": "Excel VBA Programming For Dummies",
+        "subtitulo": null,
+        "autores": [
+            "John Walkenbach"
+        ],
+        "editorial": "Wiley & Sons, Incorporated, John",
+        "fechaPublicacion": 2004,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "1119077397"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1119077443"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781118490372"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781118491744"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0470632755"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781118490389"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0470632771"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1119518237"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780764578526"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1118491742"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "111849038X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781119518242"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780470632758"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1118490371"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781119077442"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1119518245"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0764574124"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1119077419"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780470503690"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0764578529"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781119077411"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780470261552"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780764574122"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781118054352"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781119077398"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780470632772"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1118054350"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0470503696"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781119518235"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0470261552"
+            }
+        ],
+        "categorias": [
+            "Computer Technology",
+            "Nonfiction",
+            "Business, computer programs",
+            "Electronic spreadsheets",
+            "Microsoft excel (computer program)",
+            "Microsoft visual basic (computer program)",
+            "Microsoft Excel (Computer file)",
+            "Microsoft Visual Basic for applications",
+            "Business",
+            "Computer programs",
+            "EXCEL 2003",
+            "EXCEL 2000",
+            "VisualBASIC fu r Applikationen",
+            "VisualBASIC für Applikationen",
+            "Development",
+            "Computer software",
+            "Visual Basic for Applications (Computer program language)",
+            "Computer software, development",
+            "Business--computer programs",
+            "Hf5548.4.m523 w34573 2004",
+            "005.54"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/6428424-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL15170814W"
+    },
+    {
+        "id": "/works/OL1753945W",
+        "titulo": "C++ how to program",
+        "subtitulo": null,
+        "autores": [
+            "Harvey M. Deitel",
+            "Paul J. Deitel"
+        ],
+        "editorial": "Apogeo",
+        "fechaPublicacion": 1992,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "9701702549"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131028278"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780139062490"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0137158025"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132665155"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130384744"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013185951X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "7302080089"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131118812"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130568434"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "2893771866"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9782893772905"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8873036708"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9332585733"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0130895717"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780136152507"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781282692992"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0136152503"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8573077409"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131181267"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780137158027"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131857576"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131118811"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132427012"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132404167"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130895714"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131797352"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0139062491"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0130384747"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "970261273X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9782893771861"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131181262"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132404168"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0130568430"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131028272"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789701702543"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8120328035"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9787302080084"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788120328037"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788573077407"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789702612735"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131859517"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131173347"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0135289106"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780273793298"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131797352"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131857575"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0133036782"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780135289105"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9702602548"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "7121055791"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789332585737"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132665158"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0273793292"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "013242701X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "2893772900"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1282692992"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788873036708"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "2893771580"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789702602545"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9787121055799"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780133036787"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9782893771588"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131173340"
+            }
+        ],
+        "categorias": [
+            "C++ (Computer program language)",
+            "C++ (Lenguaje de programación)",
+            "C plus plus (computer program language)",
+            "Uml (computer science)",
+            "C (Computer program language)",
+            "Qa76.73.c153 d45 2001",
+            "C++ (Langage de programmation)",
+            "Problèmes et exercices",
+            "Problems, exercises",
+            "C plus-plus (langage de programmation)",
+            "UML (informatique)",
+            "Conception orientée objets (informatique)",
+            "Bibliothèque standard STL (Informatique)",
+            "Conception orientée objet",
+            "Programmation orientée objet",
+            "UML (Langage de modélisation)",
+            "Computer Technology",
+            "Engineering",
+            "Nonfiction",
+            "Technology",
+            "Text Book",
+            "Scholarly",
+            "Manuali",
+            "C++",
+            "Literary collections",
+            "Computadores",
+            "Teoria e técnicas de programação"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/15111375-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL1753945W"
+    },
+    {
+        "id": "/works/OL4439701W",
+        "titulo": "The now habit",
+        "subtitulo": null,
+        "autores": [
+            "Neil Fiore"
+        ],
+        "editorial": "Distributed by St. Martin's Press",
+        "fechaPublicacion": 1988,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "1440681317"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0874775043"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780874775044"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781585425525"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1440684049"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781428193604"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1440684952"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781440681318"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781440684951"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1596590769"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "142819360X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1529146682"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "1585425524"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781440684043"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781596590762"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9781529146684"
+            }
+        ],
+        "categorias": [
+            "Psychological aspects",
+            "Psychological aspects of Work",
+            "Play",
+            "Procrastination",
+            "Psychological aspects of Play",
+            "Work",
+            "Time management",
+            "Travail",
+            "Jeu",
+            "Aspect psychologique",
+            "Budgets temps",
+            "Work, psychological aspects",
+            "Play, psychological aspects",
+            "Self-Improvement",
+            "play--psychological aspects",
+            "procrastination",
+            "work--psychological aspects",
+            "Nonfiction"
+        ],
+        "idioma": "eng",
+        "imagen": "https://covers.openlibrary.org/b/id/8231849-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL4439701W"
+    },
+    {
+        "id": "/works/OL1753949W",
+        "titulo": "Java How to Program",
+        "subtitulo": null,
+        "autores": [
+            "Harvey M. Deitel",
+            "Paul J. Deitel"
+        ],
+        "editorial": "Tandem Library",
+        "fechaPublicacion": 1997,
+        "descripcion": null,
+        "isbn": [
+            {
+                "type": "ISBN",
+                "identifier": "0131016210"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132861631"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789701700440"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130176080"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131483986"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131290143"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131202368"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0613923065"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130341518"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131290142"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "027367823X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0139062491"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131016217"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0132634015"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780139062490"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788576050193"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0130125075"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132634014"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130125071"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131483989"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0130743674"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780613923064"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0130176087"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9782893772547"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9702605180"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131541597"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780132861632"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "289377184X"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780130743671"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0138993947"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0130341517"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780138993948"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9782893771847"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9701700449"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780131836617"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131836617"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131541595"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8573077271"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8576050196"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9780273678236"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788120328006"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9788573077278"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "2893772544"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "0131202367"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "8120328000"
+            },
+            {
+                "type": "ISBN",
+                "identifier": "9789702605188"
+            }
+        ],
+        "categorias": [
+            "Internet programming",
+            "Java (Computer program language)",
+            "Microsoft Visual J++",
+            "Programming (Electronic computers)",
+            "Internet programlama",
+            "LINGUAGEM DE PROGRAMAÇÃO",
+            "Java (Langage de programmation)",
+            "Java (Bilgisayar programlama dili)",
+            "Programmation sur Internet",
+            "Java (Linguagem de programação de computador)",
+            "Programmation orientée objets (informatique)",
+            "Programmation",
+            "Manuel",
+            "Ciência da computação",
+            "Computer Technology",
+            "Nonfiction",
+            "Text Book",
+            "Java"
+        ],
+        "idioma": "spa",
+        "imagen": "https://covers.openlibrary.org/b/id/15111428-M.jpg",
+        "enlace": "https://openlibrary.org/works/OL1753949W"
+    }
+]

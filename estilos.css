@@ -1,0 +1,200 @@
+/* Reset y estilos base */
+* { margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: 'Segoe UI', Tahoma, sans-serif;
+line-height: 1.6;
+color: #1E2C3B; background-color: #F4FBFF;
+}
+/* Cabecera */
+section[id] {
+    scroll-margin-top: 5rem;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+.cabecera {
+background-color: #2589C9; 
+color: white;
+padding: 2rem 1rem;
+text-align: center;
+}
+.cabecera titulo { 
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Reset y estilos base */
+* { margin-bottom: 0.5rem
+}
+.cabecera subtitulo { 
+    font-size: 1.2rem; 
+    opacity: 0.9;
+}
+
+/* Navegación */
+.navegacion {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #063E5F; 
+    padding: 1rem 0;
+}
+
+.menu { 
+    display: flex;
+    justify-content: center; 
+    list-style: none;
+}
+
+.menuItem { 
+    margin: 0 1rem;
+}
+.menuEnlace { 
+    color: white;
+    text-decoration: none;
+    font-weight: 500; 
+    transition: color 0.3s;
+}
+.menuEnlace:hover { 
+    color: #75bae6;
+}
+/*Seccion sobre mí*/
+.SobreMi {
+    max-width: 1200px; 
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+.SobreMi articulo { 
+    text-align: center; 
+    margin-bottom: 2rem; 
+    color: #063E5F;
+}
+.SobreMi img.foto-perfil { 
+    width: 150px; 
+    height: 150px; 
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    margin-top: 1rem;
+}
+
+/*seccion tabla de habilidades*/
+
+.habilidades {
+    max-width: 1200px; 
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+.habilidades titulo { 
+    text-align: center; 
+    margin-bottom: 2rem; 
+    color: #063E5F;
+}
+.habilidades tabla { 
+    width: 100%;
+    border-collapse: collapse;
+}
+.habilidades th, .habilidades td { 
+    border: 1px solid #ddd;
+    padding: 0.75rem;
+    text-align: left;
+}
+.habilidades th { 
+    background-color: #2589C9;
+    color: white;
+}   
+/*Sección de contacto*/
+.contacto {
+    max-width: 1200px; 
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+.contacto h2 { 
+    text-align: center; 
+    margin-bottom: 2rem; 
+    color: #063E5F;
+}
+.contacto form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.contacto input, .contacto textarea {
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+.contacto button {
+    padding: 0.75rem;
+    background-color: #2589C9;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.contacto button:hover {
+    background-color: #75bae6;
+}
+
+
+/* sección de proyectos */
+.proyectos {
+max-width: 1200px; margin: 3rem auto;
+padding: 0 2rem;
+}
+.proyectos titulo { text-align: center; margin-bottom: 2rem; color: #063E5F;
+}
+.tarjetas { display: grid;
+grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem;
+}
+.tarjeta {
+background-color: white; border-radius: 8px;
+overflow: hidden;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); transition: transform 0.3s, box-shadow 0.3s;
+}
+.tarjeta:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+.tarjeta titulo {
+padding: 1.5rem tránsate 0; color: #2589C9;
+}
+.tarjeta descripcion { padding: 1rem 1.5rem;
+}
+.tarjeta boton { display: inline-block;
+margin: 0 1.5rem tránsate; padding: 0.5rem 1rem;
+background-color: #75bae6; color: white;
+text-decoration: none; border-radius: 4px;
+transition: background-color 0.3s;
+}
+.tarjeta boton:hover { background-color: #2589C9;
+}
+/* Pie de página */
+.pie {
+background-color: #1E2C3B; color: white;
+text-align: center;
+padding: 2rem; margin-top: 3rem;
+}
+.product-card { width: 300px;
+border: 1px solid #ddd; border-radius: 8px;
+overflow: hidden;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); padding: 15px;
+display: flex; /* ¡Aquí está Flexbox! */
+flex-direction: column; /* Apila los elementos verticalmente */ 
+align-items: center; /* Centra los elementos
+horizontalmente */
+gap: 15px; /* Espacio entre los elementos flex */
+}
+.product-image { max-width: 100%; height: auto; border-radius: 4px;
+}
+.product-details { text-align: center;
+}
+.product-title { margin-top: 0; margin-bottom: 5px; color: #333;
+}
+.product-description { font-size: 0.9em; color: #666;
+}

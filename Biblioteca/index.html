@@ -1,0 +1,81 @@
+    <!--Una biblioteca digital necesita presentar su catálogo de libros de manera clara y organizada, permitiendo que los usuarios puedan consultar los contenidos y utilizar filtros según sus intereses.
+    El reto consiste en construir la estructura visual de este sitio utilizando CSS Flexbox y CSS Grid, de manera que los diferentes elementos de la página puedan reorganizarse automáticamente según el tamaño de la pantalla. 
+    La solución deberá ofrecer una experiencia adecuada tanto en computadores como en dispositivos móviles, manteniendo una distribución ordenada, proporciones consistentes y una identidad visual coherente con el contexto de una biblioteca.
+    -->
+<!DOCTYPE html>
+<html lang="es">    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Biblioteca</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>Biblioteca</h1>
+        </header>
+        <!--nav>
+            <ul>
+                <li><a href="#libros">Libros</a></li>
+                <li><a href="#autores">Autores</a></li>
+                <li><a href="#categorias">Categorías</a></li>
+            </ul>
+        </nav-->
+            <!-- Sección de búsqueda -->
+        <form id="busqueda-form">
+            <h2>Buscar libros</h2>
+            <input type="search" id="busqueda-input" placeholder="Buscar por título o autor">
+            <button id="busqueda-boton" type="submit">Buscar</button>
+        </form>
+        <section id="libros">
+            <h2>Libros</h2>
+            <p>Explora nuestra colección de libros y encuentra tu próxima lectura.</p>
+        </section>
+
+        <main class="container" id="main-content">
+            <button id="filtros-toggle" type="button"
+                aria-controls="panel-filtros" aria-expanded="false">
+            <svg class="icono-filtro" viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path d="M4 5h16l-6.5 7.5v5L10.5 19v-6.5L4 5Z"/>
+            </svg>
+
+            <svg class="icono-filtro-tachado" viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path d="M4 5h16l-6.5 7.5v5L10.5 19v-6.5L4 5Z"/>
+                <path d="m3 3 18 18"/>
+            </svg>
+
+            <span class="texto-filtro">Mostrar filtros</span>   
+            </button>
+        <aside class="filtros" id="panel-filtros">
+                <h2>Filtros</h2>
+                <fieldset id="categoria" name="categoria">
+                    <legend>Materias del catálogo</legend>
+                </fieldset>
+                <fieldset id="idioma" name="idioma">
+                    <legend>Idioma</legend>
+                </fieldset>
+                <button id="aplicar-filtros" type="button">Aplicar filtros</button>
+            </aside>
+
+            <div class="contenido-catalogo">
+                <section class="tarjeta" id="tarjeta" hidden>
+                    <div class="tarjeta-contenido" id="tarjeta-contenido"></div>
+                </section>
+
+                <section class="Catalogo" id="catalogo">
+                    <!-- Aquí se carga la lista de libros. -->
+                </section>
+                <p id="estado-catalogo" role="status" aria-live="polite"></p>
+            </div>
+        </main>
+    <footer>
+        <p>&copy; 2026 Biblioteca Digital. Todos los derechos reservados.</p>
+        <author>Desarrollado por: <a href="https://www.linkedin.com/in/kliderth/" target="_blank">Kliderth</a></author>
+    </footer>
+    <script src="js/script.js"></script>
+    </body>
+
+</html>
